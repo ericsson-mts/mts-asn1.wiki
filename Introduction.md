@@ -4,4 +4,7 @@
 
 # Structure
 
-In order to parse protocol grammar file (.asn), it uses [ANTLR](https://www.antlr.org/) to generate a tree model of the grammar file. Once it's done, mts-asn1 generate translators based on the tree model which will encode and decode messages. 
+
+
+In order to parse protocol grammar file (.asn), it uses [ANTLR](https://www.antlr.org/) to generate a tree model of the grammar file. Once it's done, mts-asn1 generate translators based on the tree model which will encode and decode messages.
+
