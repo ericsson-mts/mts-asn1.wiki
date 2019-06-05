@@ -1,0 +1,1 @@
+**mts-asn1** is an **Ericsson** project to support protocols write in [ASN.1](https://en.wikipedia.org/wiki/Abstract_Syntax_Notation_One) and encode in U-PER for [**mts**](https://github.com/ericsson-mts/mts). 
