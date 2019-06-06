@@ -1,6 +1,6 @@
 # What's mts-asn1 ?
 
-mts-asn1 is a multi-platform project written in JAVA. It aims to use protocols described in ASN.1 U-PER. In order to do that, it allows you to write your data in various format (JSON, XML, ...).
+mts-asn1 is a multi-platform project written in JAVA. It aims to use protocols described in ASN.1 PER. In order to do that, it allows you to write your data in various format (JSON, XML, ...).
 
 # How to use it ?  
 
