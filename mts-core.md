@@ -1,31 +1,31 @@
-#Packages
+# Packages
 
-####classhandler
+#### classhandler
 
 Parse CLASS keyword and his friends (cf [example](https://www.oss.com/asn1/resources/asn1-made-simple/advanced-topics.html)). 
 
-####constant
+#### constant
 
-Parse constants which in needed during translator generation nor encoding.
+Parse constants which are needed during translator generation nor encoding.
 
-####constraint
+#### constraint
 
 Parse constraint using ConstraintVisitor. All constraint are in Constraints which is use by translator
 
-####factory
+#### factory
 
 Give interfaces for encoding and dataformat modules
 
-####registry
+#### registry
 
 Store translators and theirs ANTLR contexts 
 
-####translator 
+#### translator 
 
 Each translator parse its context and store information for encoding module. Translator are equivalent to ASN.1 data, 
 they can be retrieve in [X.691](https://www.itu.int/rec/T-REC-X.691/en) specification for example.
 
-####visitor
+#### visitor
 
 Browse ANTLR tree and store contexts in indexing registry. It allows us to do some king of "lazy parsing" of ANTLR 
 contexts.
