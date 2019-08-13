@@ -20,10 +20,11 @@ mts-asn1-plugin : Generate java classes to help using dataformat
 
 #### Encoding modules
 
-mts-per : PER encoding/decoding
+[mts-per](https://github.com/ericsson-mts/mts-asn1/wiki/mts-per) : PER encoding/decoding
 
 #### Dataformats modules 
 
 mts-json : JSON dataformat
 
 mts-xml : XML dataformat
+
